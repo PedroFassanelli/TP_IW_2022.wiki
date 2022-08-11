@@ -1,4 +1,4 @@
-_**# Integrantes:**_
+# Integrantes:
 * Bressan Diego
 * Fassanellí Pedro
 * Lastra Yair
@@ -6,7 +6,7 @@ _**# Integrantes:**_
 
 https://github.com/PedroFassanelli/TP_IW_2022
 
-_**# Validación de la idea:**_
+# Validación de la idea:
 **## “Noti-Barrios”**
 La idea consiste en un sitio web donde vecinos de un mismo barrio puedan registrarse y poder enterarse de las noticias y/o eventos que sucedan en su BARRIO.
 _Los tipos de usuarios que se contemplarían serian:_
@@ -18,7 +18,7 @@ Comentarios y Novedades que cualquier vecino pueda subir, por ejemplo:
 Adicional a esto:
 Las publicaciones serán de tipo privadas (solo para los miembros del mismo barrio) o públicas.
 
-_**# Revisión previa:**_
+# Revisión previa:
 **## Grupo 1: “Huellas a Casa”**
 * Positivo: La idea es interesante y práctica.
 * Negativo: el proyecto se canceló.
