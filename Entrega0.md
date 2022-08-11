@@ -12,32 +12,32 @@ https://github.com/PedroFassanelli/TP_IW_2022
 
 # Revisión previa:
 ## Grupo 1: “Huellas a Casa”
-• Positivo: La idea es interesante y práctica.
-• Negativo: el proyecto se canceló.
+* Positivo: La idea es interesante y práctica.
+* Negativo: el proyecto se canceló.
 
 ## Grupo 2: “Compra-venta de Libros”
-• Positivo: El sistema de calificación es una propuesta interesante.
-• Negativo: el proyecto se canceló.
+* Positivo: El sistema de calificación es una propuesta interesante.
+* Negativo: el proyecto se canceló.
 
 ## Grupo 3: “Organización de eventos”
-• Positivo: Minimalista y Simple.
-• Negativo: Dio error de autenticación al querer registrarse. Cuando ingresas datos incorrecto en el registro, las notificaciones de error se siguen mostrando en la pagina principal.
+* Positivo: Minimalista y Simple.
+* Negativo: Dio error de autenticación al querer registrarse. Cuando ingresas datos incorrecto en el registro, las notificaciones de error se siguen mostrando en la pagina principal.
 
 ## Grupo 4: “Rafaela Colabora”
-• Positivo: Es una buena idea para contribuir a la solidaridad y la colaboración de la ciudad.
-• Negativo: no carga el sitio.
+* Positivo: Es una buena idea para contribuir a la solidaridad y la colaboración de la ciudad.
+* Negativo: no carga el sitio.
 
 ## Grupo 5: “Canjes”
-• Positivo: Para la actualidad es una buena idea como alternativa a Mas poco vendo. Interfaz simple y fácil de utilizar.
-• Negativo: El apartado de búsqueda por texto no funciona y las imágenes no se muestran.
+* Positivo: Para la actualidad es una buena idea como alternativa a Mas poco vendo. Interfaz simple y fácil de utilizar.
+* Negativo: El apartado de búsqueda por texto no funciona y las imágenes no se muestran.
 
 ## Grupo 6: “Turnos Online”
-• Positivo: Útil y práctica, la idea es original y posee una interfaz amigable.
-• Negativo: En BACKEND no encontramos problemas, en cuanto a FRONTEND es adecuado para el tiempo en el cual se desarrolla. Del registrar no se puede volver (a menos que toques Saca tu Turno) ni ir a iniciar sesión.
+* Positivo: Útil y práctica, la idea es original y posee una interfaz amigable.
+* Negativo: En BACKEND no encontramos problemas, en cuanto a FRONTEND es adecuado para el tiempo en el cual se desarrolla. Del registrar no se puede volver (a menos que toques Saca tu Turno) ni ir a iniciar sesión.
 
 ## Grupo 7: “Trabajos Finales UCSE”
-• Positivo: Cumple con la funcionalidad requerida. 
-• Negativo: La interfaz es simple y poco atractiva. El filtro de año acepta números negativos y cuando ingresas a una publicación no te deja salir.
+* Positivo: Cumple con la funcionalidad requerida. 
+* Negativo: La interfaz es simple y poco atractiva. El filtro de año acepta números negativos y cuando ingresas a una publicación no te deja salir.
 
 ## Ranking:
 ### 1° Grupo 6
