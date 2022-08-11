@@ -9,7 +9,7 @@ https://github.com/PedroFassanelli/TP_IW_2022
 # Validación de la idea:
 ## “Noti-Barrios”
 La idea consiste en un sitio web donde vecinos de un mismo barrio puedan registrarse y poder enterarse de las noticias y/o eventos que sucedan en su BARRIO.
-_Los tipos de usuarios que se contemplarían serian:_
+Los tipos de usuarios que se contemplarían serian:
 Vecinos de un barrio que entran al sitio para enterarse de noticias del barrio.
 Cualquier usuario podrá subir eventos siempre y cuando estén registrado en el sitio.
 Comentarios y Novedades que cualquier vecino pueda subir, por ejemplo:
