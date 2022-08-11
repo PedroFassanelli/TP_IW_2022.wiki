@@ -1,4 +1,4 @@
-_**# Integrantes: **_
+_**# Integrantes:**_
 * Bressan Diego
 * Fassanellí Pedro
 * Lastra Yair
@@ -13,8 +13,8 @@ _Los tipos de usuarios que se contemplarían serian:_
 Vecinos de un barrio que entran al sitio para enterarse de noticias del barrio.
 Cualquier usuario podrá subir eventos siempre y cuando estén registrado en el sitio.
 Comentarios y Novedades que cualquier vecino pueda subir, por ejemplo:
-*Un perro que ladra constantemente en un Domicio particular.
-*Una alarma que falla.
+* Un perro que ladra constantemente en un Domicio particular.
+* Una alarma que falla.
 Adicional a esto:
 Las publicaciones serán de tipo privadas (solo para los miembros del mismo barrio) o públicas.
 
