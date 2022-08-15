@@ -14,25 +14,25 @@ La motivación del sitio es que los vecinos de Rafaela puedan estar informados d
 
 # 2- Análisis competitivo
 ### Reddit:
-+ Sitio muy conocido y con muchos usuarios.
-+ Posee grupos de discusión para todo tipo de noticia.
-- En ocasiones existen mas de un grupo para un determinado tema.
-- Cualquier usuario puede ingresar a cualquier grupo y realizar publicaciones.
++ Ventaja: Sitio muy conocido y con muchos usuarios.
++ Ventaja: Posee grupos de discusión para todo tipo de noticia.
+- Desventaja: En ocasiones existen mas de un grupo para un determinado tema.
+- Desventaja: Cualquier usuario puede ingresar a cualquier grupo y realizar publicaciones.
 
 ### Grupos de Facebook:
-+ El ingreso a los grupos esta controlado normalmente por el creador del mismo, quien decide si acepta o rechaza a los usuarios que soliciten unirse.
-- Cualquier usuario puede crear un grupo, lo que hace que existan muchos grupos iguales.
++ Ventaja: El ingreso a los grupos esta controlado normalmente por el creador del mismo, quien decide si acepta o rechaza a los usuarios que soliciten unirse.
+- Desventaja: Cualquier usuario puede crear un grupo, lo que hace que existan muchos grupos iguales.
 
 ### Grupos de WhatsApp:
-+ La interacción entre los usuarios es más cercana ya que se conocen fuera de la aplicación.
-+ Permite el mandar audios y realizar llamadas de ser necesario.
-- Para poder ingresar al grupo se debe comunicar el usuario con el administrador del grupo en persona.
-- Al ser un chat, es difícil la comunicación dentro del mismo.
++ Ventaja: La interacción entre los usuarios es más cercana ya que se conocen fuera de la aplicación.
++ Ventaja: Permite el mandar audios y realizar llamadas de ser necesario.
+- Desventaja: Para poder ingresar al grupo se debe comunicar el usuario con el administrador del grupo en persona.
+- Desventaja: Al ser un chat, es difícil la comunicación dentro del mismo.
 
 ### ViaPais:
-+ Diariamente suben todas las novedades y noticias de cada provincia y ciudad.
-+ Se puede encontrar las noticias de cualquier ciudad que uno quiera leer.
-- No permiten usuarios.
++ Ventaja: Diariamente suben todas las novedades y noticias de cada provincia y ciudad.
++ Ventaja: Se puede encontrar las noticias de cualquier ciudad que uno quiera leer.
+- Desventaja: No permiten usuarios.
 
 # 3- Identificación de usuarios
 ## Clases de usuario
