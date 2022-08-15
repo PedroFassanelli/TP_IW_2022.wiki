@@ -13,6 +13,7 @@ Los usuarios también podrán reportar publicaciones que no cumplan con las norm
 La motivación del sitio es que los vecinos de Rafaela puedan estar informados de las cosas que suceden en sus barrios y en la ciudad. También ofrecer una buena y fluida comunicación entre los vecinos.
 
 # 2- Análisis competitivo
+## Online
 ### Reddit:
 + Ventaja: Sitio muy conocido y con muchos usuarios.
 + Ventaja: Posee grupos de discusión para todo tipo de noticia.
@@ -33,6 +34,15 @@ La motivación del sitio es que los vecinos de Rafaela puedan estar informados d
 + Ventaja: Diariamente suben todas las novedades y noticias de cada provincia y ciudad.
 + Ventaja: Se puede encontrar las noticias de cualquier ciudad que uno quiera leer.
 - Desventaja: No permiten usuarios.
+
+## Offline
+### Somos Rafaela:
++ Ventaja: Posee muchos usuarios visualizando el programa.
+- Desventaja: Al ser un programa en vivo, requiere que estés atento al horario de emisión.
+
+### Radio Rafaela:
++ Ventajas: Comunica las nuevas novedades rápidamente.
+- Desventajas: Pocos usuarios lo utilizan.
 
 # 3- Identificación de usuarios
 ## Clases de usuario
