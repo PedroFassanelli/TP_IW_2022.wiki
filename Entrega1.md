@@ -12,6 +12,28 @@ Los usuarios también podrán reportar publicaciones que no cumplan con las norm
 
 La motivación del sitio es que los vecinos de Rafaela puedan estar informados de las cosas que suceden en sus barrios y en la ciudad. También ofrecer una buena y fluida comunicación entre los vecinos.
 
+# 2- Análisis competitivo
+### Reddit:
++ Sitio muy conocido y con muchos usuarios.
++ Posee grupos de discusión para todo tipo de noticia.
+- En ocasiones existen mas de un grupo para un determinado tema.
+- Cualquier usuario puede ingresar a cualquier grupo y realizar publicaciones.
+
+### Grupos de Facebook:
++ El ingreso a los grupos esta controlado normalmente por el creador del mismo, quien decide si acepta o rechaza a los usuarios que soliciten unirse.
+- Cualquier usuario puede crear un grupo, lo que hace que existan muchos grupos iguales.
+
+### Grupos de WhatsApp:
++ La interacción entre los usuarios es más cercana ya que se conocen fuera de la aplicación.
++ Permite el mandar audios y realizar llamadas de ser necesario.
+- Para poder ingresar al grupo se debe comunicar el usuario con el administrador del grupo en persona.
+- Al ser un chat, es difícil la comunicación dentro del mismo.
+
+### ViaPais:
++ Diariamente suben todas las novedades y noticias de cada provincia y ciudad.
++ Se puede encontrar las noticias de cualquier ciudad que uno quiera leer.
+- No permiten usuarios.
+
 # 3- Identificación de usuarios
 ## Clases de usuario
 * Los **usuarios no registrados** pueden acceder a la página principal, buscar usuarios y novedades de visibilidad pública.
@@ -46,7 +68,7 @@ Una vez que el usuario inició sesión, debe hacer click en "Crear Publicación"
 
 - Buscar una publicación: el usuario quiere buscar una publicación que había leído la semana pasada en el apartado público y debido a la gran cantidad
 de publicaciones no logra encontrarla fácilmente scrolleando.
-El usuario debe ir al buscador del sitio y en este se puede buscar una noticia por título (escribiendolo completo o solo una parte) o filtrar por un rango de fechas para facilitar la búsqueda.
+El usuario debe ir al buscador del sitio y en este se puede buscar una noticia por título (escribiéndolo completo o solo una parte) o filtrar por un rango de fechas para facilitar la búsqueda.
 
 - Comentar una publicación: el usuario quiere responder una publicación donde se buscan recomendaciones de peluquerías en el barrio.
 El usuario debe utilizar la opción de "Responder" sobre la publicación, y completar una caja de texto con el comentario, una vez que ya finalizó el comentario hace click en "Publicar". Si el usuario está registrado y logueado el comentario se publica con éxito, de lo contrario se le muestra un cartel al usuario indicando que debe iniciar sesión y se lo redirecciona al inicio de sesión. Una vez que el usuario inició sesión el comentario sigue estando, y debe hacer click en "Publicar".
