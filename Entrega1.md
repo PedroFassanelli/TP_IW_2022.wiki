@@ -1,5 +1,4 @@
-Próximamente...
-## 1- Justificación del proyecto
+# 1- Justificación del proyecto
 El sitio web "Noti-Barrios" está destinado a la difusión de eventos que ocurren en los distintos barrios y la interacción entre los vecinos de Rafaela. 
 En el sitio se pueden encontrar noticias, anuncios, discusiones creadas por los distintos usuarios y pueden ser públicas o privadas de cada barrio. Un posteo privado puede ser visto sólo por los usuarios que vivan en ese barrio y sólo ellos pueden interactuar. Mientras que en un posteo público pueden verlo y participar usuarios de cualquier barrio.
 
@@ -13,7 +12,34 @@ Los usuarios también podrán reportar publicaciones que no cumplan con las norm
 
 La motivación del sitio es que los vecinos de Rafaela puedan estar informados de las cosas que suceden en sus barrios y en la ciudad. También ofrecer una buena y fluida comunicación entre los vecinos.
 
-## 4- Escenarios de uso
+# 3- Identificación de usuarios
+## Clases de usuario
+* Los **usuarios no registrados** pueden acceder a la página principal, buscar usuarios y novedades de visibilidad pública.
+* Los **usuarios registrados**, además de contar con la funcionalidad de los usuarios no registrados, pueden crear o eliminar sus propias novedades/noticias. También pueden dejar valoraciones y comentarios en las diferentes publicaciones a las que tenga acceso, seguir a personas y acceder rápidamente a las novedades públicas de mayor interés (usuarios seguidos) en la página principal sin necesidad de buscarlas.
+* Los **usuarios verificados** (medios locales o personas relevantes), además de contar con la funcionalidad de los usuarios registrados, poseen una insignia en su perfil para confirmar la autenticidad de la cuenta.
+* Los **usuarios moderadores**, además de contar con la funcionalidad de los usuarios registrados, poseen permisos para moderar las publicaciones (eliminar, dejar en espera de revisión, deshacer eliminación) y a los usuarios registrados/verificados (banear, desbanear).
+* Los **usuarios administradores** son los encargados de definir las normativas que rigen el sitio web y de gestionar los diferentes tipos de usuarios, cuentan con las funcionalidades para moderar a los usuarios registrados, verificados y moderadores.
+
+## Perfiles de usuario
+### Perfil de usuario #1
+* Manuel, 42 años, peluquero.
+* No está muy familiarizado con las nuevas tecnologías, accede al sitio principalmente desde el celular.
+* Con el objetivo de informarse, ingresa a la página "Noti-Barrio" para encontrar las publicaciones y novedades más relevantes sobre el barrio en el que reside.
+* Le gustan los deportes, viajar y disfrutar de su familia.
+
+### Perfil de usuario #2
+* Adrián, 36 años, panadero.
+* Tiene conocimientos básicos de computación, accede al sitio principalmente desde el celular y ocasionalmente desde la PC.
+* Con el objetivo de publicitar su negocio, ingresa a la página "Noti-Barrio" para publicar novedades y ofertas de su panadería.
+* Le gusta pescar, escuchar música y mirar vídeos graciosos en redes sociales.
+
+### Perfil de usuario #3
+* Elena, 29 años, desarrolladora en una empresa.
+* Tiene conocimientos avanzados de computación, accede al sitio principalmente desde su PC y ocasionalmente desde el celular.
+* Paseando por su barrio, se percató que una alarma vecinal estaba fallando. Con el objetivo de informar a los demás, ingresa a la página "Noti-Barrio" para realizar una publicación del suceso y que los posibles interesados estén al tanto de la situación.
+* Le gustan los videojuegos, mirar películas y pasear a su perro.
+
+# 4- Escenarios de uso
 - Crear una publicación privada: un usuario quiere realizar una publicación para su barrio donde se presenta como nuevo vecino. 
 El usuario debe ingresar al sitio e ir a la opción de "Registrarse" si es la primera vez o "Iniciar Sesión" si ya tiene una cuenta. Luego debe completar los datos de registro o de inicio de sesión, si se está registrando debe validar la cuenta con su correo electrónico.
 Una vez que el usuario inició sesión, debe hacer click en "Crear Publicación" y completar los campos requeridos (tema, titulo, descripción) y marcar la opción de publicación "Privado".
