@@ -1,4 +1,4 @@
-**# Flujo de estados y flujo de páginas de usuarios**
+** Flujo de estados y flujo de páginas de usuarios**
 
 ## Flujo de Páginas - LOGIN y REGISTRACIÓN DE USUARIO
 
