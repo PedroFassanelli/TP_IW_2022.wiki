@@ -22,6 +22,7 @@ La motivación del sitio es que los vecinos de Rafaela puedan estar informados d
 
 ### Grupos de Facebook:
 + Ventaja: El ingreso a los grupos esta controlado normalmente por el creador del mismo, quien decide si acepta o rechaza a los usuarios que soliciten unirse.
++ Ventaja: Se puede acceder desde PCs, tablets, celulares por la web o por aplicación.
 - Desventaja: Cualquier usuario puede crear un grupo, lo que hace que existan muchos grupos iguales.
 
 ### Grupos de WhatsApp:
@@ -29,6 +30,7 @@ La motivación del sitio es que los vecinos de Rafaela puedan estar informados d
 + Ventaja: Permite el mandar audios y realizar llamadas de ser necesario.
 - Desventaja: Para poder ingresar al grupo se debe comunicar el usuario con el administrador del grupo en persona.
 - Desventaja: Al ser un chat, es difícil la comunicación dentro del mismo.
+- Desventajas: Los mensajes no están ordenados y se reciben todo el tiempo al celular, lo cual puede resultar molesto.
 
 ### ViaPais:
 + Ventaja: Diariamente suben todas las novedades y noticias de cada provincia y ciudad.
@@ -39,10 +41,22 @@ La motivación del sitio es que los vecinos de Rafaela puedan estar informados d
 ### Somos Rafaela:
 + Ventaja: Posee muchos usuarios visualizando el programa.
 - Desventaja: Al ser un programa en vivo, requiere que estés atento al horario de emisión.
+- Desventaja: Solo se emite por televisión.
 
 ### Radio Rafaela:
 + Ventajas: Comunica las nuevas novedades rápidamente.
 - Desventajas: Pocos usuarios lo utilizan.
+
+### Boca a boca
++ Ventajas: 
+- Desventajas: Fácil tergiversación de la información.
+- Desventajas: 
+
+### Diarios locales:
++ Ventajas: Mejor llegada a personas mayores.
+- Desventajas: Cada vez se están utilizando menos los diarios en papel.
+- Desventajas: Contienen las noticias más importante de la ciudad y del país.
+- Desventajas: No existe ningún tipo de interacción entre los consumidores.
 
 # 3- Identificación de usuarios
 ## Clases de usuario
