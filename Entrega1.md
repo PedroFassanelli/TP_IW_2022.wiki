@@ -86,7 +86,7 @@ La motivación del sitio es que los vecinos de Rafaela puedan estar informados d
 * Le gustan los videojuegos, mirar películas y pasear a su perro.
 
 # 4- Escenarios de uso
--Unirse a un barrio: un usuario entra al sitio por primera vez luego de registrarse y quiere formar parte de un barrio para enterarse de las últimas novedades.
+- Unirse a un barrio: un usuario entra al sitio por primera vez luego de registrarse y quiere formar parte de un barrio para enterarse de las últimas novedades.
 El usuario debe ir al aparado Mi Barrio y tendrá lo opción de "Unirme a un barrio". Al hacer click en esta opción le aparecerá un listado con todos los barrios de la ciudad y deberá seleccionar uno y hacer click la opción "Solicitar Unirme". Una vez hecha la solicitud debe esperar a que sea aceptada o rechazada por un administrador o moderador.
 
 - Crear una publicación privada: un usuario quiere realizar una publicación para su barrio donde se presenta como nuevo vecino. 
