@@ -58,7 +58,7 @@ La motivación del sitio es que los vecinos de Rafaela puedan estar informados d
 * Comunicación unidireccional.
 * Generalmente es tedioso escucharlas debido a la gran cantidad de publicidad.
 
-## Boca a boca
+## Boca en boca
 ### Ventajas:
 * Ideal para usuarios que no tienen acceso a ningún tipo de medio.
 * Existe una relación y comunicación directa entre las dos partes.
@@ -107,7 +107,7 @@ La motivación del sitio es que los vecinos de Rafaela puedan estar informados d
 
 # 4- Escenarios de uso
 - Unirse a un barrio: un usuario entra al sitio por primera vez luego de registrarse y quiere formar parte de un barrio para enterarse de las últimas novedades.
-El usuario debe ir al aparado Mi Barrio y tendrá lo opción de "Unirme a un barrio". Al hacer click en esta opción le aparecerá un listado con todos los barrios de la ciudad y deberá seleccionar uno y hacer click la opción "Solicitar Unirme". Una vez hecha la solicitud debe esperar a que sea aceptada o rechazada por un administrador o moderador.
+El usuario debe ir al apartado Mi Barrio y tendrá lo opción de "Unirme a un barrio". Al hacer click en esta opción le aparecerá un listado con todos los barrios de la ciudad y deberá seleccionar uno y hacer click la opción "Solicitar Unirme". Una vez hecha la solicitud debe esperar a que sea aceptada o rechazada por un administrador o moderador.
 
 - Crear una publicación privada: un usuario quiere realizar una publicación para su barrio donde se presenta como nuevo vecino. 
 El usuario debe ingresar al sitio e ir a la opción de "Registrarse" si es la primera vez o "Iniciar Sesión" si ya tiene una cuenta. Luego debe completar los datos de registro o de inicio de sesión, si se está registrando debe validar la cuenta con su correo electrónico.
