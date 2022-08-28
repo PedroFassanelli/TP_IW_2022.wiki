@@ -12,6 +12,7 @@ Los usuarios también podrán reportar publicaciones que no cumplan con las norm
 
 La motivación del sitio es que los vecinos de Rafaela puedan estar informados de las cosas que suceden en sus barrios y en la ciudad. También ofrecer una buena y fluida comunicación entre los vecinos.
 
+
 # Análisis competitivo: Online
 
 ## Grupos de Facebook
@@ -20,7 +21,7 @@ La motivación del sitio es que los vecinos de Rafaela puedan estar informados d
 * Facebook posee una gran base de usuarios por lo que las comunidades tienden a ser muy activas.
 * Gratuito y disponible para varios dispositivos.
 ### Desventajas:
-* No necesariamente existirá un grupo del barrio que nos interesa.
+* No necesariamente existirá un grupo del barrio que nos interese.
 * Si cualquier usuario puede crear un grupo, existe la posibilidad de que haya más de 1 grupo con el mismo fin.
 * Se pueden encontrar publicaciones poco confiables.
 
@@ -40,31 +41,42 @@ La motivación del sitio es que los vecinos de Rafaela puedan estar informados d
 * Gratuito y con una inmediatez mayor a la de los medios tradicionales.
 * El contenido que se publica es confiable.
 ### Desventajas:
-* No permiten usuarios y, por ende, publicaciones/opiniones de los mismos.
+* Comunicación unidireccional.
 * Exceso de publicidad y promoción de productos.
-* Para acceder rápidamente a las noticias de un barrio particular debe usarse su buscador.
+* Para acceder rápidamente a las noticias de un barrio en particular debe usarse su buscador.
 
 
 # Análisis competitivo: Offline
-## Somos Rafaela:
-+ Ventaja: Posee muchos usuarios visualizando el programa.
-- Desventaja: Al ser un programa en vivo, requiere que estés atento al horario de emisión.
-- Desventaja: Solo se emite por televisión.
 
 ## Radio Rafaela:
-+ Ventajas: Comunica las nuevas novedades rápidamente.
-- Desventajas: Pocos usuarios lo utilizan.
+### Ventajas
+* La información se propaga al instante y comunica las novedades rápidamente.
+* Gratuito y, como prácticamente todo el mundo posee una, puede alcanzar una gran cantidad de usuarios.
+* El contenido que se comunica es confiable.
+### Desventajas
+* Solo permite la transmisión de audio.
+* Comunicación unidireccional.
+* Generalmente es tedioso escucharlas debido a la gran cantidad de publicidad.
 
 ## Boca a boca
-+ Ventajas: 
-- Desventajas: Fácil tergiversación de la información.
-- Desventajas: 
+### Ventajas:
+* Ideal para usuarios que no tienen acceso a ningún tipo de medio.
+* Existe una relación y comunicación directa entre las dos partes.
+### Desventajas:
+* Fácil tergiversación de la información.
+* Está limitado a la información que las otras personas pueden ofrecer.
+* No siempre es posible comunicarse con las personas cara a cara.
 
 ## Diarios locales:
-+ Ventajas: Mejor llegada a personas mayores.
-- Desventajas: Cada vez se están utilizando menos los diarios en papel.
-- Desventajas: Contienen las noticias más importante de la ciudad y del país.
-- Desventajas: No existe ningún tipo de interacción entre los consumidores.
+### Ventajas:
+* Contienen las noticias más importantes de la ciudad y del país.
+* Mejor llegada a una audiencia local y mayor.
+* El contenido que se comunica es confiable.
+### Desventajas:
+* Cada vez se están utilizando menos al ser reemplazados por medios digitales.
+* Comunicación unidireccional.
+* Exceso de publicidad y promoción de productos.
+
 
 # Identificación de usuarios
 ## Clases de usuario
