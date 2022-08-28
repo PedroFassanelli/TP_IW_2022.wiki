@@ -1,4 +1,4 @@
-# 1- Justificación del proyecto
+# Justificación del proyecto
 El sitio web "Noti-Barrios" está destinado a la difusión de eventos que ocurren en los distintos barrios y la interacción entre los vecinos de Rafaela. 
 En el sitio se pueden encontrar noticias, anuncios, discusiones creadas por los distintos usuarios y pueden ser públicas o privadas de cada barrio. Un posteo privado puede ser visto sólo por los usuarios que vivan en ese barrio y sólo ellos pueden interactuar. Mientras que en un posteo público pueden verlo y participar usuarios de cualquier barrio.
 
@@ -12,53 +12,61 @@ Los usuarios también podrán reportar publicaciones que no cumplan con las norm
 
 La motivación del sitio es que los vecinos de Rafaela puedan estar informados de las cosas que suceden en sus barrios y en la ciudad. También ofrecer una buena y fluida comunicación entre los vecinos.
 
-# 2- Análisis competitivo
-## Online
-### Reddit:
-+ Ventaja: Sitio muy conocido y con muchos usuarios.
-+ Ventaja: Posee grupos de discusión para todo tipo de noticia.
-- Desventaja: En ocasiones existen mas de un grupo para un determinado tema.
-- Desventaja: Cualquier usuario puede ingresar a cualquier grupo y realizar publicaciones.
+# Análisis competitivo: Online
 
-### Grupos de Facebook:
-+ Ventaja: El ingreso a los grupos esta controlado normalmente por el creador del mismo, quien decide si acepta o rechaza a los usuarios que soliciten unirse.
-+ Ventaja: Se puede acceder desde PCs, tablets, celulares por la web o por aplicación.
-- Desventaja: Cualquier usuario puede crear un grupo, lo que hace que existan muchos grupos iguales.
+## Grupos de Facebook
+### Ventajas:
+* El acceso a un grupo está controlado por el creador del mismo, quien decide si acepta o rechaza a los usuarios que soliciten unirse.
+* Facebook posee una gran base de usuarios por lo que las comunidades tienden a ser muy activas.
+* Gratuito y disponible para varios dispositivos.
+### Desventajas:
+* No necesariamente existirá un grupo del barrio que nos interesa.
+* Si cualquier usuario puede crear un grupo, existe la posibilidad de que haya más de 1 grupo con el mismo fin.
+* Se pueden encontrar publicaciones poco confiables.
 
-### Grupos de WhatsApp:
-+ Ventaja: La interacción entre los usuarios es más cercana ya que se conocen fuera de la aplicación.
-+ Ventaja: Permite el mandar audios y realizar llamadas de ser necesario.
-- Desventaja: Para poder ingresar al grupo se debe comunicar el usuario con el administrador del grupo en persona.
-- Desventaja: Al ser un chat, es difícil la comunicación dentro del mismo.
-- Desventajas: Los mensajes no están ordenados y se reciben todo el tiempo al celular, lo cual puede resultar molesto.
+## Grupos de WhatsApp
+### Ventajas:
+* La interacción entre los usuarios es más cercana ya que se conocen fuera de la aplicación.
+* Permite el mandar audios y realizar llamadas de ser necesario.
+* Gratuito y disponible para varios dispositivos.
+### Desventajas:
+* Para poder ingresar al grupo se debe comunicar el usuario con el administrador del grupo en persona.
+* Al ser un chat, es difícil la comunicación dentro del mismo.
+* Los mensajes no están ordenados y se reciben todo el tiempo al celular, lo cual puede resultar molesto.
 
-### ViaPais:
-+ Ventaja: Diariamente suben todas las novedades y noticias de cada provincia y ciudad.
-+ Ventaja: Se puede encontrar las noticias de cualquier ciudad que uno quiera leer.
-- Desventaja: No permiten usuarios.
+## RafaelaNoticias:
+### Ventajas:
+* Diariamente suben todas las novedades y noticias más relevantes de la ciudad.
+* Gratuito y con una inmediatez mayor a la de los medios tradicionales.
+* El contenido que se publica es confiable.
+### Desventajas:
+* No permiten usuarios y, por ende, publicaciones/opiniones de los mismos.
+* Exceso de publicidad y promoción de productos.
+* Para acceder rápidamente a las noticias de un barrio particular debe usarse su buscador.
 
-## Offline
-### Somos Rafaela:
+
+# Análisis competitivo: Offline
+## Somos Rafaela:
 + Ventaja: Posee muchos usuarios visualizando el programa.
 - Desventaja: Al ser un programa en vivo, requiere que estés atento al horario de emisión.
 - Desventaja: Solo se emite por televisión.
 
-### Radio Rafaela:
+## Radio Rafaela:
 + Ventajas: Comunica las nuevas novedades rápidamente.
 - Desventajas: Pocos usuarios lo utilizan.
 
-### Boca a boca
+## Boca a boca
 + Ventajas: 
 - Desventajas: Fácil tergiversación de la información.
 - Desventajas: 
 
-### Diarios locales:
+## Diarios locales:
 + Ventajas: Mejor llegada a personas mayores.
 - Desventajas: Cada vez se están utilizando menos los diarios en papel.
 - Desventajas: Contienen las noticias más importante de la ciudad y del país.
 - Desventajas: No existe ningún tipo de interacción entre los consumidores.
 
-# 3- Identificación de usuarios
+# Identificación de usuarios
 ## Clases de usuario
 * Los **usuarios no registrados** pueden acceder a la página principal, buscar usuarios y novedades de visibilidad pública.
 * Los **usuarios registrados**, además de contar con la funcionalidad de los usuarios no registrados, pueden crear o eliminar sus propias novedades/noticias. También pueden dejar valoraciones y comentarios en las diferentes publicaciones a las que tenga acceso, seguir a personas y acceder rápidamente a las novedades públicas de mayor interés (usuarios seguidos) en la página principal sin necesidad de buscarlas.
