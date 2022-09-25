@@ -62,6 +62,8 @@ La motivación del sitio es que los vecinos de Rafaela puedan estar informados d
 ### Ventajas:
 * Ideal para usuarios que no tienen acceso a ningún tipo de medio.
 * Existe una relación y comunicación directa entre las dos partes.
+* Podes enterarte de eventos del barrio sin la necesidad de buscar en ningún lado.
+
 ### Desventajas:
 * Fácil tergiversación de la información.
 * Está limitado a la información que las otras personas pueden ofrecer.
